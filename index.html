@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KOOKA Hub</title>
-<meta name="description" content="Une équipe d’agents IA pour créer ton jeu Roblox. Gratuit, pour Windows.">
+<meta name="description" content="A team of AI agents to build your Roblox game. Free, for Windows.">
 <meta property="og:title" content="KOOKA Hub">
-<meta property="og:description" content="Une équipe d’agents IA pour créer ton jeu Roblox. Gratuit, pour Windows.">
+<meta property="og:description" content="A team of AI agents to build your Roblox game. Free, for Windows.">
 <meta property="og:image" content="https://jok2of.github.io/kooka/app.jpg">
 <link rel="icon" href="icon.png">
 <style>
@@ -33,40 +33,65 @@ a { color: #e3c6ff; }
 <main>
   <header>
     <img src="icon.png" alt="">
-    <h1>Une équipe d’IA pour ton jeu Roblox</h1>
-    <p>Claude et ChatGPT travaillent ensemble dans la même app : menus, scripts, map et images. Tu écris ce que tu veux, ils le font.</p>
-    <a class="get" id="get" href="https://github.com/JOK2OF/kooka/releases/latest/download/KOOKA-Hub.exe">Télécharger pour Windows</a>
-    <p id="state" role="status">Gratuit, 116 Mo.</p>
+    <h1>An AI team for your Roblox game</h1>
+    <p>Claude and ChatGPT work together in one app: menus, scripts, maps and images. You type what you want, they build it.</p>
+    <a class="get" id="get" href="https://github.com/JOK2OF/kooka/releases/latest/download/KOOKA-Hub.exe">Download for Windows</a>
+    <p id="state" role="status">Free, 116 MB.</p>
   </header>
 
-  <img class="shot" src="app.jpg" width="1360" height="860" alt="KOOKA Hub avec deux agents. L’agent Images vient de créer une icône d’épée de feu.">
+  <img class="shot" src="app.jpg" width="1360" height="860" alt="KOOKA Hub with two agents. The Images agent has just made a fire sword icon.">
 
   <div class="two">
     <div>
-      <h2>Des images gratuites, sur ton PC</h2>
-      <p>Icônes et miniatures se créent sur ta carte graphique, sans compte et sans limite. Il faut 4 Go de mémoire graphique et 6,6 Go à installer depuis l’app.</p>
+      <h2>Free images, on your PC</h2>
+      <p>Icons and thumbnails are made on your graphics card, with no account and no limit. You need 4 GB of graphics memory and a 6.6 GB install from the app.</p>
     </div>
-    <img class="shot" src="image.jpg" width="960" height="540" loading="lazy" alt="Miniature créée par l’app : trois tigres dans la glace, de plus en plus gros, sur des pick-up orange.">
+    <img class="shot" src="image.jpg" width="960" height="540" loading="lazy" alt="Thumbnail made by the app: three tigers in ice, bigger and bigger, on orange pickup trucks.">
   </div>
 
   <div class="two" style="align-items:start">
     <div>
-      <h2>Pour commencer</h2>
-      <ol><li>Ouvre KOOKA-Hub.exe.</li><li>Connecte ton compte Claude ou ChatGPT.</li><li>Crée un projet et choisis tes agents.</li></ol>
+      <h2>Get started</h2>
+      <ol><li>Open KOOKA-Hub.exe.</li><li>Connect your Claude or ChatGPT account.</li><li>Create a project and pick your agents.</li></ol>
     </div>
     <div>
-      <h2>Windows affiche un avertissement ?</h2>
-      <p>C’est normal pour une app gratuite sans signature payante. Vérifie que le fichier vient bien de cette page, puis clique sur « Informations complémentaires » et « Exécuter quand même ».</p>
+      <h2>Windows shows a warning?</h2>
+      <p>This is normal for a free app without a paid signature. Check that the file comes from this page, then click “More info” and “Run anyway”.</p>
     </div>
   </div>
-  <small>L’app est gratuite, mais Claude demande un abonnement. KOOKA Hub n’est pas affilié à Roblox, Anthropic, OpenAI ou Google. <a href="https://github.com/JOK2OF/kooka/releases">Versions et empreintes du fichier</a></small>
+  <small>The app is free, but Claude needs a subscription. KOOKA Hub is not affiliated with Roblox, Anthropic, OpenAI or Google. <a href="https://github.com/JOK2OF/kooka/releases">Versions and file hashes</a></small>
 </main>
 <script>
+// La page est en anglais ; un navigateur en français la voit en français.
+const FR = {
+ "An AI team for your Roblox game": "Une équipe d’IA pour ton jeu Roblox",
+ "Claude and ChatGPT work together in one app: menus, scripts, maps and images. You type what you want, they build it.": "Claude et ChatGPT travaillent ensemble dans la même app : menus, scripts, map et images. Tu écris ce que tu veux, ils le font.",
+ "Download for Windows": "Télécharger pour Windows",
+ "Free, 116 MB.": "Gratuit, 116 Mo.",
+ "Free images, on your PC": "Des images gratuites, sur ton PC",
+ "Icons and thumbnails are made on your graphics card, with no account and no limit. You need 4 GB of graphics memory and a 6.6 GB install from the app.": "Icônes et miniatures se créent sur ta carte graphique, sans compte et sans limite. Il faut 4 Go de mémoire graphique et 6,6 Go à installer depuis l’app.",
+ "Get started": "Pour commencer",
+ "Open KOOKA-Hub.exe.": "Ouvre KOOKA-Hub.exe.",
+ "Connect your Claude or ChatGPT account.": "Connecte ton compte Claude ou ChatGPT.",
+ "Create a project and pick your agents.": "Crée un projet et choisis tes agents.",
+ "Windows shows a warning?": "Windows affiche un avertissement ?",
+ "This is normal for a free app without a paid signature. Check that the file comes from this page, then click “More info” and “Run anyway”.": "C’est normal pour une app gratuite sans signature payante. Vérifie que le fichier vient bien de cette page, puis clique sur « Informations complémentaires » et « Exécuter quand même ».",
+ "The app is free, but Claude needs a subscription. KOOKA Hub is not affiliated with Roblox, Anthropic, OpenAI or Google.": "L’app est gratuite, mais Claude demande un abonnement. KOOKA Hub n’est pas affilié à Roblox, Anthropic, OpenAI ou Google.",
+ "Versions and file hashes": "Versions et empreintes du fichier",
+ "KOOKA Hub with two agents. The Images agent has just made a fire sword icon.": "KOOKA Hub avec deux agents. L’agent Images vient de créer une icône d’épée de feu.",
+ "Thumbnail made by the app: three tigers in ice, bigger and bigger, on orange pickup trucks.": "Miniature créée par l’app : trois tigres dans la glace, de plus en plus gros, sur des pick-up orange."
+};
+const french = navigator.language.startsWith('fr'), tr = (en, fr) => (french ? fr : en);
+if (french) {
+  document.documentElement.lang = 'fr';
+  for (const walker = document.createTreeWalker(document.querySelector('main'), NodeFilter.SHOW_TEXT); walker.nextNode();) { const fr = FR[walker.currentNode.data.trim()]; if (fr) walker.currentNode.data = walker.currentNode.data.replace(walker.currentNode.data.trim(), () => fr); }
+  for (const img of document.images) img.alt = FR[img.alt] || img.alt;
+}
 // Le téléchargement part tout seul, une fois par visite, et seulement sur un PC Windows.
 const get = document.getElementById('get'), state = document.getElementById('state');
-const started = () => { state.textContent = 'Le téléchargement démarre. Rien ne se passe ? Clique sur le bouton.'; };
+const started = () => { state.textContent = tr('Your download is starting. Nothing happening? Click the button.', 'Le téléchargement démarre. Rien ne se passe ? Clique sur le bouton.'); };
 get.addEventListener('click', started);
-if (!/Windows/.test(navigator.userAgent)) state.textContent = 'KOOKA Hub marche sur PC Windows. Ouvre cette page depuis ton PC.';
+if (!/Windows/.test(navigator.userAgent)) state.textContent = tr('KOOKA Hub runs on Windows PCs. Open this page on your PC.', 'KOOKA Hub marche sur PC Windows. Ouvre cette page depuis ton PC.');
 else if (!sessionStorage.getItem('kooka')) { sessionStorage.setItem('kooka', '1'); setTimeout(() => { location.href = get.href; started(); }, 900); }
 </script>
 </html>

@@ -1,5 +1,5 @@
 # KOOKA Hub
 
-Une équipe d'agents IA pour créer ton jeu Roblox. Gratuit, pour Windows.
+A team of AI agents to build your Roblox game. Free, for Windows.
 
-**Site : https://jok2of.github.io/kooka/**
+**Site: https://jok2of.github.io/kooka/**
