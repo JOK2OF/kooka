@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KOOKA Hub</title>
+<meta name="description" content="Une équipe d’agents IA pour créer ton jeu Roblox. Gratuit, pour Windows.">
+<meta property="og:title" content="KOOKA Hub">
+<meta property="og:description" content="Une équipe d’agents IA pour créer ton jeu Roblox. Gratuit, pour Windows.">
+<meta property="og:image" content="https://jok2of.github.io/kooka/app.jpg">
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: Onest; src: url(onest.woff2); font-weight: 100 900; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #f7f3fc; background: #0d0916; font: 17px/1.6 Onest, "Segoe UI", sans-serif; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(rgb(13 9 22 / .55), #0d0916 95%), url(wall-soie.jpg) center / cover; }
+main { max-width: 1080px; margin: auto; padding: 56px 20px 64px; }
+header { display: grid; justify-items: start; gap: 18px; }
+header img { width: 76px; border-radius: 18px; }
+h1 { margin: 0; font-size: clamp(34px, 6vw, 60px); line-height: 1.08; letter-spacing: -.02em; max-width: 15ch; }
+h2 { font-size: 24px; margin: 0 0 6px; }
+p { margin: 0; max-width: 62ch; color: #d9d0e6; }
+.get { display: inline-block; padding: 15px 28px; border-radius: 14px; border: 1px solid #d9b3ff; background: linear-gradient(#7c3fc0, #4b1f80); color: #fff; font-weight: 700; font-size: 18px; text-decoration: none; }
+.get:hover { filter: brightness(1.15); }
+:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+#state { min-height: 1.6em; color: #f7f3fc; }
+.shot { display: block; width: 100%; height: auto; margin: 48px 0; border-radius: 16px; border: 1px solid rgb(255 255 255 / .18); }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 40px; align-items: center; margin-bottom: 48px; }
+.two .shot { margin: 0; }
+ol { margin: 0; padding-left: 22px; color: #d9d0e6; }
+small { color: #b9aec8; }
+a { color: #e3c6ff; }
+</style>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <h1>Une équipe d’IA pour ton jeu Roblox</h1>
+    <p>Claude et ChatGPT travaillent ensemble dans la même app : menus, scripts, map et images. Tu écris ce que tu veux, ils le font.</p>
+    <a class="get" id="get" href="https://github.com/JOK2OF/kooka/releases/latest/download/KOOKA-Hub.exe">Télécharger pour Windows</a>
+    <p id="state" role="status">Gratuit, 116 Mo.</p>
+  </header>
+
+  <img class="shot" src="app.jpg" width="1360" height="860" alt="KOOKA Hub avec deux agents. L’agent Images vient de créer une icône d’épée de feu.">
+
+  <div class="two">
+    <div>
+      <h2>Des images gratuites, sur ton PC</h2>
+      <p>Icônes et miniatures se créent sur ta carte graphique, sans compte et sans limite. Il faut 4 Go de mémoire graphique et 6,6 Go à installer depuis l’app.</p>
+    </div>
+    <img class="shot" src="image.jpg" width="960" height="540" loading="lazy" alt="Miniature créée par l’app : trois tigres dans la glace, de plus en plus gros, sur des pick-up orange.">
+  </div>
+
+  <div class="two" style="align-items:start">
+    <div>
+      <h2>Pour commencer</h2>
+      <ol><li>Ouvre KOOKA-Hub.exe.</li><li>Connecte ton compte Claude ou ChatGPT.</li><li>Crée un projet et choisis tes agents.</li></ol>
+    </div>
+    <div>
+      <h2>Windows affiche un avertissement ?</h2>
+      <p>C’est normal pour une app gratuite sans signature payante. Vérifie que le fichier vient bien de cette page, puis clique sur « Informations complémentaires » et « Exécuter quand même ».</p>
+    </div>
+  </div>
+  <small>L’app est gratuite, mais Claude demande un abonnement. KOOKA Hub n’est pas affilié à Roblox, Anthropic, OpenAI ou Google. <a href="https://github.com/JOK2OF/kooka/releases">Versions et empreintes du fichier</a></small>
+</main>
+<script>
+// Le téléchargement part tout seul, une fois par visite, et seulement sur un PC Windows.
+const get = document.getElementById('get'), state = document.getElementById('state');
+const started = () => { state.textContent = 'Le téléchargement démarre. Rien ne se passe ? Clique sur le bouton.'; };
+get.addEventListener('click', started);
+if (!/Windows/.test(navigator.userAgent)) state.textContent = 'KOOKA Hub marche sur PC Windows. Ouvre cette page depuis ton PC.';
+else if (!sessionStorage.getItem('kooka')) { sessionStorage.setItem('kooka', '1'); setTimeout(() => { location.href = get.href; started(); }, 900); }
+</script>
+</html>
